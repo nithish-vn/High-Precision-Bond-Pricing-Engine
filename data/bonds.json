@@ -1,0 +1,86 @@
+[
+  {
+    "bond_id": "IN0020240019_GSEC_726",
+    "face_value": "1000.00",
+    "issue_date": "2024-01-15",
+    "dated_date": "2024-01-15",
+    "maturity_date": "2034-01-15",
+    "settlement_lag_days": 1,
+    "calendar": "IN_MUMBAI",
+    "business_day_convention": "ModifiedFollowing",
+    "day_count": "ACT/ACT_ICMA",
+    "frequency": 2,
+    "stub_rule": "ShortFront",
+    "eom": false,
+    "ex_dividend_days": 0,
+    "coupon_schedule": [
+      { "effective_from": "2024-01-15", "annual_rate": "0.0726" }
+    ],
+    "quote": { "type": "ytm", "value": "0.0695", "curve_id": "INR_GSEC" }
+  },
+  {
+    "bond_id": "YUBI_CORP_STEPUP_2031",
+    "face_value": "1000.00",
+    "issue_date": "2025-03-31",
+    "dated_date": "2025-03-31",
+    "maturity_date": "2031-03-31",
+    "settlement_lag_days": 2,
+    "calendar": "IN_MUMBAI",
+    "business_day_convention": "ModifiedFollowing",
+    "day_count": "30/360_US",
+    "frequency": 2,
+    "stub_rule": "None",
+    "eom": true,
+    "ex_dividend_days": 5,
+    "coupon_schedule": [
+      { "effective_from": "2025-03-31", "annual_rate": "0.0780" },
+      { "effective_from": "2028-03-31", "annual_rate": "0.0840" }
+    ],
+    "call_schedule": [
+      { "date": "2029-03-31", "call_price": "101.00" }
+    ],
+    "quote": { "type": "clean_price", "value": "102.35", "curve_id": "INR_GSEC" }
+  },
+  {
+    "bond_id": "INFRA_AMORT_2030",
+    "face_value": "1000.00",
+    "issue_date": "2025-06-15",
+    "dated_date": "2025-06-15",
+    "maturity_date": "2030-06-15",
+    "settlement_lag_days": 1,
+    "calendar": "IN_MUMBAI",
+    "business_day_convention": "Following",
+    "day_count": "ACT/365F",
+    "frequency": 4,
+    "stub_rule": "ShortBack",
+    "eom": false,
+    "ex_dividend_days": 0,
+    "coupon_schedule": [
+      { "effective_from": "2025-06-15", "annual_rate": "0.0815" }
+    ],
+    "amortization_schedule": [
+      { "date": "2027-06-15", "principal_paid": "250.00" },
+      { "date": "2028-06-15", "principal_paid": "250.00" },
+      { "date": "2029-06-15", "principal_paid": "250.00" },
+      { "date": "2030-06-15", "principal_paid": "250.00" }
+    ],
+    "quote": { "type": "curve", "curve_id": "INR_GSEC" }
+  },
+  {
+    "bond_id": "ZERO_COUPON_UST_2030",
+    "face_value": "1000.00",
+    "issue_date": "2025-06-15",
+    "dated_date": "2025-06-15",
+    "maturity_date": "2030-06-15",
+    "settlement_lag_days": 1,
+    "calendar": "US_NYC",
+    "business_day_convention": "ModifiedFollowing",
+    "day_count": "ACT/ACT_ISDA",
+    "frequency": 0,
+    "stub_rule": "None",
+    "eom": false,
+    "ex_dividend_days": 0,
+    "coupon_schedule": [],
+    "quote": { "type": "clean_price", "value": "82.45", "curve_id": "USD_TREASURY" }
+  }
+]

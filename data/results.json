@@ -1,0 +1,669 @@
+[
+  {
+    "accrued_interest": "30.483978",
+    "accrued_interest_per_100": "3.048398",
+    "bond_id": "IN0020240019_GSEC_726",
+    "cash_flows": [
+      {
+        "accrual_end": "2026-07-15",
+        "accrual_start": "2026-01-15",
+        "coupon": "36.300000",
+        "payment_date": "2026-07-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2027-01-15",
+        "accrual_start": "2026-07-15",
+        "coupon": "36.300000",
+        "payment_date": "2027-01-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2027-07-15",
+        "accrual_start": "2027-01-15",
+        "coupon": "36.300000",
+        "payment_date": "2027-07-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2028-01-15",
+        "accrual_start": "2027-07-15",
+        "coupon": "36.300000",
+        "payment_date": "2028-01-17",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2028-07-15",
+        "accrual_start": "2028-01-15",
+        "coupon": "36.300000",
+        "payment_date": "2028-07-17",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2029-01-15",
+        "accrual_start": "2028-07-15",
+        "coupon": "36.300000",
+        "payment_date": "2029-01-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2029-07-15",
+        "accrual_start": "2029-01-15",
+        "coupon": "36.300000",
+        "payment_date": "2029-07-16",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2030-01-15",
+        "accrual_start": "2029-07-15",
+        "coupon": "36.300000",
+        "payment_date": "2030-01-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2030-07-15",
+        "accrual_start": "2030-01-15",
+        "coupon": "36.300000",
+        "payment_date": "2030-07-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2031-01-15",
+        "accrual_start": "2030-07-15",
+        "coupon": "36.300000",
+        "payment_date": "2031-01-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2031-07-15",
+        "accrual_start": "2031-01-15",
+        "coupon": "36.300000",
+        "payment_date": "2031-07-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2032-01-15",
+        "accrual_start": "2031-07-15",
+        "coupon": "36.300000",
+        "payment_date": "2032-01-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2032-07-15",
+        "accrual_start": "2032-01-15",
+        "coupon": "36.300000",
+        "payment_date": "2032-07-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2033-01-15",
+        "accrual_start": "2032-07-15",
+        "coupon": "36.300000",
+        "payment_date": "2033-01-17",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2033-07-15",
+        "accrual_start": "2033-01-15",
+        "coupon": "36.300000",
+        "payment_date": "2033-07-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "36.300000"
+      },
+      {
+        "accrual_end": "2034-01-15",
+        "accrual_start": "2033-07-15",
+        "coupon": "36.300000",
+        "payment_date": "2034-01-16",
+        "principal": "1000.000000",
+        "remaining_notional": "0.000000",
+        "total": "1036.300000"
+      }
+    ],
+    "clean_price": "1017.945871",
+    "clean_price_per_100": "101.794587",
+    "convexity": "40.16881163",
+    "dirty_price": "1048.429849",
+    "dirty_price_per_100": "104.842985",
+    "dv01": "0.58819382",
+    "dv01_per_100": "0.05881938",
+    "elasticity": {
+      "dq_dp": "-215226.596189",
+      "point_elasticity": "-22.34150987",
+      "shocks": [
+        {
+          "expected_delta_q": "-541378.67",
+          "extrapolated": true,
+          "implied_delta_price": "2.993612",
+          "proceeds_delta": "-537944.50",
+          "shock_bps": -50
+        },
+        {
+          "expected_delta_q": "-299064.62",
+          "extrapolated": false,
+          "implied_delta_price": "1.483645",
+          "proceeds_delta": "-294319.48",
+          "shock_bps": -25
+        },
+        {
+          "expected_delta_q": "-124492.97",
+          "extrapolated": false,
+          "implied_delta_price": "0.590300",
+          "proceeds_delta": "-121673.29",
+          "shock_bps": -10
+        },
+        {
+          "expected_delta_q": "127663.22",
+          "extrapolated": false,
+          "implied_delta_price": "-0.586088",
+          "proceeds_delta": "123458.63",
+          "shock_bps": 10
+        },
+        {
+          "expected_delta_q": "318162.13",
+          "extrapolated": false,
+          "implied_delta_price": "-1.457324",
+          "proceeds_delta": "304944.13",
+          "shock_bps": 25
+        },
+        {
+          "expected_delta_q": "608910.68",
+          "extrapolated": false,
+          "implied_delta_price": "-2.888326",
+          "proceeds_delta": "573926.80",
+          "shock_bps": 50
+        }
+      ]
+    },
+    "in_ex_dividend_window": false,
+    "macaulay_duration": "5.80519106",
+    "modified_duration": "5.61023538",
+    "settlement_date": "2026-06-16",
+    "worst_workout_date": "2034-01-15",
+    "yield_to_worst": "0.0695000000",
+    "ytm": "0.0695000000",
+    "z_spread": "-0.0000462206"
+  },
+  {
+    "accrued_interest": "16.683333",
+    "accrued_interest_per_100": "1.668333",
+    "bond_id": "YUBI_CORP_STEPUP_2031",
+    "cash_flows": [
+      {
+        "accrual_end": "2026-09-30",
+        "accrual_start": "2026-03-31",
+        "coupon": "39.000000",
+        "payment_date": "2026-09-30",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "39.000000"
+      },
+      {
+        "accrual_end": "2027-03-31",
+        "accrual_start": "2026-09-30",
+        "coupon": "39.000000",
+        "payment_date": "2027-03-31",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "39.000000"
+      },
+      {
+        "accrual_end": "2027-09-30",
+        "accrual_start": "2027-03-31",
+        "coupon": "39.000000",
+        "payment_date": "2027-09-30",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "39.000000"
+      },
+      {
+        "accrual_end": "2028-03-31",
+        "accrual_start": "2027-09-30",
+        "coupon": "39.000000",
+        "payment_date": "2028-03-31",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "39.000000"
+      },
+      {
+        "accrual_end": "2028-09-30",
+        "accrual_start": "2028-03-31",
+        "coupon": "42.000000",
+        "payment_date": "2028-09-29",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "42.000000"
+      },
+      {
+        "accrual_end": "2029-03-31",
+        "accrual_start": "2028-09-30",
+        "coupon": "42.000000",
+        "payment_date": "2029-03-30",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "42.000000"
+      },
+      {
+        "accrual_end": "2029-09-30",
+        "accrual_start": "2029-03-31",
+        "coupon": "42.000000",
+        "payment_date": "2029-09-28",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "42.000000"
+      },
+      {
+        "accrual_end": "2030-03-31",
+        "accrual_start": "2029-09-30",
+        "coupon": "42.000000",
+        "payment_date": "2030-03-29",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "42.000000"
+      },
+      {
+        "accrual_end": "2030-09-30",
+        "accrual_start": "2030-03-31",
+        "coupon": "42.000000",
+        "payment_date": "2030-09-30",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "42.000000"
+      },
+      {
+        "accrual_end": "2031-03-31",
+        "accrual_start": "2030-09-30",
+        "coupon": "42.000000",
+        "payment_date": "2031-03-31",
+        "principal": "1000.000000",
+        "remaining_notional": "0.000000",
+        "total": "1042.000000"
+      }
+    ],
+    "clean_price": "1023.500000",
+    "clean_price_per_100": "102.350000",
+    "convexity": "18.60797918",
+    "dirty_price": "1040.183333",
+    "dirty_price_per_100": "104.018333",
+    "dv01": "0.40274476",
+    "dv01_per_100": "0.04027448",
+    "elasticity": {
+      "dq_dp": "-206461.646515",
+      "point_elasticity": "-24.47643508",
+      "shocks": [
+        {
+          "expected_delta_q": "-366932.97",
+          "extrapolated": true,
+          "implied_delta_price": "2.037918",
+          "proceeds_delta": "-365439.64",
+          "shock_bps": -50
+        },
+        {
+          "expected_delta_q": "-197220.39",
+          "extrapolated": false,
+          "implied_delta_price": "1.012911",
+          "proceeds_delta": "-195107.93",
+          "shock_bps": -25
+        },
+        {
+          "expected_delta_q": "-81632.47",
+          "extrapolated": false,
+          "implied_delta_price": "0.403713",
+          "proceeds_delta": "-80395.01",
+          "shock_bps": -10
+        },
+        {
+          "expected_delta_q": "84384.38",
+          "extrapolated": false,
+          "implied_delta_price": "-0.401777",
+          "proceeds_delta": "82559.69",
+          "shock_bps": 10
+        },
+        {
+          "expected_delta_q": "214115.36",
+          "extrapolated": false,
+          "implied_delta_price": "-1.000813",
+          "proceeds_delta": "208363.81",
+          "shock_bps": 25
+        },
+        {
+          "expected_delta_q": "430453.83",
+          "extrapolated": false,
+          "implied_delta_price": "-1.989529",
+          "proceeds_delta": "414829.20",
+          "shock_bps": 50
+        }
+      ]
+    },
+    "in_ex_dividend_window": false,
+    "macaulay_duration": "4.01806901",
+    "modified_duration": "3.87186325",
+    "settlement_date": "2026-06-17",
+    "worst_workout_date": "2029-03-31",
+    "yield_to_worst": "0.0737594750",
+    "ytm": "0.0755221718",
+    "z_spread": "0.0066016622"
+  },
+  {
+    "accrued_interest": "0.223288",
+    "accrued_interest_per_100": "0.022329",
+    "bond_id": "INFRA_AMORT_2030",
+    "cash_flows": [
+      {
+        "accrual_end": "2026-09-15",
+        "accrual_start": "2026-06-15",
+        "coupon": "20.542466",
+        "payment_date": "2026-09-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "20.542466"
+      },
+      {
+        "accrual_end": "2026-12-15",
+        "accrual_start": "2026-09-15",
+        "coupon": "20.319178",
+        "payment_date": "2026-12-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "20.319178"
+      },
+      {
+        "accrual_end": "2027-03-15",
+        "accrual_start": "2026-12-15",
+        "coupon": "20.095890",
+        "payment_date": "2027-03-15",
+        "principal": "0.000000",
+        "remaining_notional": "1000.000000",
+        "total": "20.095890"
+      },
+      {
+        "accrual_end": "2027-06-15",
+        "accrual_start": "2027-03-15",
+        "coupon": "20.542466",
+        "payment_date": "2027-06-15",
+        "principal": "250.000000",
+        "remaining_notional": "750.000000",
+        "total": "270.542466"
+      },
+      {
+        "accrual_end": "2027-09-15",
+        "accrual_start": "2027-06-15",
+        "coupon": "15.406849",
+        "payment_date": "2027-09-15",
+        "principal": "0.000000",
+        "remaining_notional": "750.000000",
+        "total": "15.406849"
+      },
+      {
+        "accrual_end": "2027-12-15",
+        "accrual_start": "2027-09-15",
+        "coupon": "15.239384",
+        "payment_date": "2027-12-15",
+        "principal": "0.000000",
+        "remaining_notional": "750.000000",
+        "total": "15.239384"
+      },
+      {
+        "accrual_end": "2028-03-15",
+        "accrual_start": "2027-12-15",
+        "coupon": "15.239384",
+        "payment_date": "2028-03-15",
+        "principal": "0.000000",
+        "remaining_notional": "750.000000",
+        "total": "15.239384"
+      },
+      {
+        "accrual_end": "2028-06-15",
+        "accrual_start": "2028-03-15",
+        "coupon": "15.406849",
+        "payment_date": "2028-06-15",
+        "principal": "250.000000",
+        "remaining_notional": "500.000000",
+        "total": "265.406849"
+      },
+      {
+        "accrual_end": "2028-09-15",
+        "accrual_start": "2028-06-15",
+        "coupon": "10.271233",
+        "payment_date": "2028-09-15",
+        "principal": "0.000000",
+        "remaining_notional": "500.000000",
+        "total": "10.271233"
+      },
+      {
+        "accrual_end": "2028-12-15",
+        "accrual_start": "2028-09-15",
+        "coupon": "10.159589",
+        "payment_date": "2028-12-15",
+        "principal": "0.000000",
+        "remaining_notional": "500.000000",
+        "total": "10.159589"
+      },
+      {
+        "accrual_end": "2029-03-15",
+        "accrual_start": "2028-12-15",
+        "coupon": "10.047945",
+        "payment_date": "2029-03-15",
+        "principal": "0.000000",
+        "remaining_notional": "500.000000",
+        "total": "10.047945"
+      },
+      {
+        "accrual_end": "2029-06-15",
+        "accrual_start": "2029-03-15",
+        "coupon": "10.271233",
+        "payment_date": "2029-06-15",
+        "principal": "250.000000",
+        "remaining_notional": "250.000000",
+        "total": "260.271233"
+      },
+      {
+        "accrual_end": "2029-09-15",
+        "accrual_start": "2029-06-15",
+        "coupon": "5.135616",
+        "payment_date": "2029-09-17",
+        "principal": "0.000000",
+        "remaining_notional": "250.000000",
+        "total": "5.135616"
+      },
+      {
+        "accrual_end": "2029-12-15",
+        "accrual_start": "2029-09-15",
+        "coupon": "5.079795",
+        "payment_date": "2029-12-17",
+        "principal": "0.000000",
+        "remaining_notional": "250.000000",
+        "total": "5.079795"
+      },
+      {
+        "accrual_end": "2030-03-15",
+        "accrual_start": "2029-12-15",
+        "coupon": "5.023973",
+        "payment_date": "2030-03-15",
+        "principal": "0.000000",
+        "remaining_notional": "250.000000",
+        "total": "5.023973"
+      },
+      {
+        "accrual_end": "2030-06-15",
+        "accrual_start": "2030-03-15",
+        "coupon": "5.135616",
+        "payment_date": "2030-06-17",
+        "principal": "250.000000",
+        "remaining_notional": "0.000000",
+        "total": "255.135616"
+      }
+    ],
+    "clean_price": "1031.210592",
+    "clean_price_per_100": "103.121059",
+    "convexity": "6.77081810",
+    "dirty_price": "1031.433879",
+    "dirty_price_per_100": "103.143388",
+    "dv01": "0.22944411",
+    "dv01_per_100": "0.02294441",
+    "elasticity": {
+      "dq_dp": "-188163.348240",
+      "point_elasticity": "-27.29814477",
+      "shocks": [
+        {
+          "expected_delta_q": "-197648.65",
+          "extrapolated": true,
+          "implied_delta_price": "1.155950",
+          "proceeds_delta": "-197885.57",
+          "shock_bps": -50
+        },
+        {
+          "expected_delta_q": "-103581.57",
+          "extrapolated": false,
+          "implied_delta_price": "0.575793",
+          "proceeds_delta": "-103318.08",
+          "shock_bps": -25
+        },
+        {
+          "expected_delta_q": "-42500.43",
+          "extrapolated": false,
+          "implied_delta_price": "0.229793",
+          "proceeds_delta": "-42291.18",
+          "shock_bps": -10
+        },
+        {
+          "expected_delta_q": "43809.38",
+          "extrapolated": false,
+          "implied_delta_price": "-0.229095",
+          "proceeds_delta": "43447.92",
+          "shock_bps": 10
+        },
+        {
+          "expected_delta_q": "111719.70",
+          "extrapolated": false,
+          "implied_delta_price": "-0.571428",
+          "proceeds_delta": "110506.42",
+          "shock_bps": 25
+        },
+        {
+          "expected_delta_q": "229600.70",
+          "extrapolated": false,
+          "implied_delta_price": "-1.138491",
+          "proceeds_delta": "226060.26",
+          "shock_bps": 50
+        }
+      ]
+    },
+    "in_ex_dividend_window": false,
+    "macaulay_duration": "2.26211400",
+    "modified_duration": "2.22451593",
+    "settlement_date": "2026-06-16",
+    "worst_workout_date": "2030-06-15",
+    "yield_to_worst": "0.0676067368",
+    "ytm": "0.0676067368",
+    "z_spread": "0.0000000000"
+  },
+  {
+    "accrued_interest": "0.000000",
+    "accrued_interest_per_100": "0.000000",
+    "bond_id": "ZERO_COUPON_UST_2030",
+    "cash_flows": [
+      {
+        "accrual_end": "2030-06-15",
+        "accrual_start": "2025-06-15",
+        "coupon": "0.000000",
+        "payment_date": "2030-06-17",
+        "principal": "1000.000000",
+        "remaining_notional": "0.000000",
+        "total": "1000.000000"
+      }
+    ],
+    "clean_price": "824.500000",
+    "clean_price_per_100": "82.450000",
+    "convexity": "17.12946324",
+    "dirty_price": "824.500000",
+    "dirty_price_per_100": "82.450000",
+    "dv01": "0.32171384",
+    "dv01_per_100": "0.03217138",
+    "elasticity": {
+      "dq_dp": "-697.393756",
+      "point_elasticity": "-0.02513340",
+      "shocks": [
+        {
+          "expected_delta_q": "-1573.82",
+          "extrapolated": true,
+          "implied_delta_price": "1.626223",
+          "proceeds_delta": "35881.48",
+          "shock_bps": -50
+        },
+        {
+          "expected_delta_q": "-661.15",
+          "extrapolated": true,
+          "implied_delta_price": "0.808698",
+          "proceeds_delta": "17950.91",
+          "shock_bps": -25
+        },
+        {
+          "expected_delta_q": "-239.34",
+          "extrapolated": true,
+          "implied_delta_price": "0.322420",
+          "proceeds_delta": "7178.21",
+          "shock_bps": -10
+        },
+        {
+          "expected_delta_q": "210.64",
+          "extrapolated": true,
+          "implied_delta_price": "-0.321008",
+          "proceeds_delta": "-7171.00",
+          "shock_bps": 10
+        },
+        {
+          "expected_delta_q": "480.41",
+          "extrapolated": true,
+          "implied_delta_price": "-0.799871",
+          "proceeds_delta": "-17907.17",
+          "shock_bps": 25
+        },
+        {
+          "expected_delta_q": "830.59",
+          "extrapolated": true,
+          "implied_delta_price": "-1.590915",
+          "proceeds_delta": "-35725.30",
+          "shock_bps": 50
+        }
+      ]
+    },
+    "in_ex_dividend_window": false,
+    "macaulay_duration": "3.99726027",
+    "modified_duration": "3.90192646",
+    "settlement_date": "2026-06-16",
+    "worst_workout_date": "2030-06-15",
+    "yield_to_worst": "0.0488649996",
+    "ytm": "0.0488649996",
+    "z_spread": "0.0030804945"
+  }
+]

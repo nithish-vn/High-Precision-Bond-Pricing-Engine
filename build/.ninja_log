@@ -1,0 +1,18 @@
+# ninja log v5
+75	3719	1796482589184924700	CMakeFiles/bond_core.dir/src/calendar/civil_date.cpp.o	d332fced53dd397d
+78	6482	1796482592005300900	CMakeFiles/bond_core.dir/src/calendar/calendar.cpp.o	2b31abded57a284b
+98	7050	1796482592484228900	CMakeFiles/bond_core.dir/src/elasticity/demand_model.cpp.o	b0a262e6e3af0428
+83	7571	1796482592888578700	CMakeFiles/bond_core.dir/src/daycount/daycount.cpp.o	cf137eb9cec4e688
+89	7718	1796482593219803200	CMakeFiles/bond_core.dir/src/curve/zero_curve.cpp.o	2c877c77e45bec5e
+105	7836	1796482593262238400	CMakeFiles/bond_core.dir/src/io/csv.cpp.o	e3215c1e03a55973
+73	8142	1796482593558661800	CMakeFiles/bond_core.dir/src/decimal/decimal12.cpp.o	955d7a0836f7582f
+94	9422	1796482594942860500	CMakeFiles/bond_core.dir/src/pricing/bond_pricer.cpp.o	b006b5de5d87f428
+4753	11840	1796482597307584700	CMakeFiles/bond_core.dir/src/io/sha256.cpp.o	93a2ac96ba459815
+87	13278	1796482598787639200	CMakeFiles/bond_core.dir/src/schedule/schedule.cpp.o	7b2e736ed3f48d05
+101	17937	1796482603378701800	CMakeFiles/bond_core.dir/src/io/json.cpp.o	c4b7ee965f34740
+7643	20026	1796482605432418600	CMakeFiles/bond_tests.dir/tests/test_main.cpp.o	6f08f75e4a170151
+7519	22399	1796482607728571000	CMakeFiles/bond_engine.dir/src/main.cpp.o	dc8da898b521003e
+6726	22624	1796482607928617700	CMakeFiles/bond_core.dir/src/io/serializers.cpp.o	fad7bbb1503e5e79
+22648	23457	1796482608741872800	libbond_core.a	10e0b27d46e4ca65
+23461	25047	1796482610244107700	bond_tests	12ec406d2d659b42
+23460	25063	1796482610256080300	bond_engine	1fce36d40aa5361e

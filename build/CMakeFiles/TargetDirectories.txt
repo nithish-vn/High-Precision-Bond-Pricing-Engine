@@ -1,0 +1,6 @@
+/mnt/c/Users/DELL/OneDrive/Desktop/yubi/build/CMakeFiles/bond_core.dir
+/mnt/c/Users/DELL/OneDrive/Desktop/yubi/build/CMakeFiles/bond_engine.dir
+/mnt/c/Users/DELL/OneDrive/Desktop/yubi/build/CMakeFiles/bond_tests.dir
+/mnt/c/Users/DELL/OneDrive/Desktop/yubi/build/CMakeFiles/test.dir
+/mnt/c/Users/DELL/OneDrive/Desktop/yubi/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/DELL/OneDrive/Desktop/yubi/build/CMakeFiles/rebuild_cache.dir

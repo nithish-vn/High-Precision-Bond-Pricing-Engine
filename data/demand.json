@@ -1,0 +1,11 @@
+{
+  "model": "logistic",
+  "observations": [
+    { "clean_price": 97.50, "quantity": 1820000.0 },
+    { "clean_price": 99.50, "quantity": 1480000.0 },
+    { "clean_price": 101.00, "quantity": 1150000.0 },
+    { "clean_price": 102.50, "quantity": 830000.0 },
+    { "clean_price": 104.00, "quantity": 560000.0 }
+  ],
+  "yield_shocks_bps": [-50, -25, -10, 10, 25, 50]
+}

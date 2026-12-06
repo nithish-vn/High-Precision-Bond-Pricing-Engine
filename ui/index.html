@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bond Pricing Engine — Report Viewer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #050505;
+      --bg-surface: #0a0a0c;
+      --bg-elevated: #111115;
+      --border: #1e1e24;
+      --gold: #D4AF37;
+      --gold-dim: rgba(212, 175, 55, 0.16);
+      --crimson: #B01C1C;
+      --crimson-dim: rgba(176, 28, 28, 0.18);
+      --text: #ecebe6;
+      --muted: #8c8b85;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-primary);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      line-height: 1.5;
+      padding: 2rem;
+    }
+    .container { max-width: 1280px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: 0.02em;
+      color: var(--gold);
+    }
+    h1 { font-size: 2.25rem; line-height: 1.1; }
+    .subtitle { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
+    .controls { display: flex; gap: 0.75rem; align-items: center; }
+    .btn, select {
+      background: var(--bg-surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+    .btn:hover, select:hover { border-color: var(--gold); }
+    .btn-gold {
+      background: var(--gold-dim);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    input[type="file"] { display: none; }
+    .status {
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      font-size: 0.875rem;
+    }
+    .status.error { border-color: var(--crimson); background: var(--crimson-dim); color: #f3b5b5; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.15rem;
+    }
+    .card .label { color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .card .val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.25rem;
+      margin-top: 0.35rem;
+      color: var(--text);
+    }
+    .card .sub { color: var(--muted); font-size: 0.78rem; margin-top: 0.2rem; font-family: 'JetBrains Mono', monospace; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-left: 0.5rem;
+    }
+    .badge-ok { background: var(--gold-dim); color: var(--gold); border: 1px solid var(--gold); }
+    .badge-warn { background: var(--crimson-dim); color: #f3b5b5; border: 1px solid var(--crimson); }
+    .panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      overflow-x: auto;
+    }
+    .panel h2 { font-size: 1.4rem; margin-bottom: 0.9rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    th, td {
+      text-align: right;
+      padding: 0.55rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      font-family: 'JetBrains Mono', monospace;
+    }
+    th {
+      color: var(--gold);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    th:first-child, td:first-child { text-align: left; }
+    tr:hover td { background: var(--bg-elevated); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>High-Precision Bond Pricing Engine</h1>
+        <p class="subtitle">Problem 1 Report Viewer &middot; Beeram Nithish Reddy &middot; VIT-AP University</p>
+      </div>
+      <div class="controls">
+        <select id="bondSelect" disabled><option>No bonds loaded</option></select>
+        <label class="btn btn-gold">
+          Load results.json
+          <input type="file" id="fileInput" accept=".json" />
+        </label>
+      </div>
+    </header>
+
+    <div id="status" class="status">Loading <code>../data/results.json</code>...</div>
+    <main id="content" style="display:none;">
+      <div style="margin-bottom:1rem; display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+        <h2 id="bondTitle" style="font-size:1.7rem;"></h2>
+        <span id="exDivBadge" class="badge"></span>
+      </div>
+
+      <div class="grid" id="metricsGrid"></div>
+
+      <div class="panel" id="elasticityPanel" style="display:none;">
+        <h2>Price Elasticity &amp; Yield Shock Sensitivity</h2>
+        <p id="elasticityMeta" class="subtitle" style="margin-bottom:0.85rem;"></p>
+        <table>
+          <thead>
+            <tr>
+              <th>Shock (bps)</th>
+              <th>Implied &Delta;Price</th>
+              <th>Expected &Delta;Q</th>
+              <th>Proceeds &Delta;</th>
+              <th>Extrapolated</th>
+            </tr>
+          </thead>
+          <tbody id="shockBody"></tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h2>Cash Flow Schedule</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Accrual Start</th>
+              <th>Accrual End</th>
+              <th>Payment Date</th>
+              <th>Coupon</th>
+              <th>Principal</th>
+              <th>Total</th>
+              <th>Remaining Notional</th>
+            </tr>
+          </thead>
+          <tbody id="cfBody"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    let bonds = [];
+    const statusEl = document.getElementById('status');
+    const contentEl = document.getElementById('content');
+    const selectEl = document.getElementById('bondSelect');
+
+    function fmtNum(v, d = 6) {
+      if (v === null || v === undefined) return '—';
+      const n = Number(v);
+      return Number.isFinite(n) ? n.toFixed(d) : String(v);
+    }
+
+    function renderBond(idx) {
+      const b = bonds[idx];
+      if (!b) return;
+      contentEl.style.display = 'block';
+      document.getElementById('bondTitle').textContent = b.bond_id;
+
+      const badge = document.getElementById('exDivBadge');
+      if (b.in_ex_dividend_window) {
+        badge.className = 'badge badge-warn';
+        badge.textContent = 'EX-DIVIDEND WINDOW';
+      } else {
+        badge.className = 'badge badge-ok';
+        badge.textContent = 'CUM-DIVIDEND';
+      }
+
+      const cards = [
+        ['Settlement Date', b.settlement_date, ''],
+        ['Clean Price (par 100)', b.clean_price_per_100, `Full: ${b.clean_price}`],
+        ['Dirty Price (par 100)', b.dirty_price_per_100, `Full: ${b.dirty_price}`],
+        ['Accrued Interest (par 100)', b.accrued_interest_per_100, `Full: ${b.accrued_interest}`],
+        ['YTM', fmtNum(b.ytm, 6), `YTW: ${fmtNum(b.yield_to_worst, 6)}`],
+        ['Worst Workout', b.worst_workout_date, b.z_spread !== undefined && b.z_spread !== null ? `Z-Spread: ${fmtNum(b.z_spread, 6)}` : 'Z-Spread: —'],
+        ['Mod / Mac Duration', fmtNum(b.modified_duration, 4), `Macaulay: ${fmtNum(b.macaulay_duration, 4)}`],
+        ['Convexity / DV01', fmtNum(b.convexity, 4), `DV01: ${fmtNum(b.dv01, 6)}`]
+      ];
+      document.getElementById('metricsGrid').innerHTML = cards.map(([l, v, s]) => `
+        <div class="card">
+          <div class="label">${l}</div>
+          <div class="val">${v}</div>
+          ${s ? `<div class="sub">${s}</div>` : ''}
+        </div>
+      `).join('');
+
+      const ep = document.getElementById('elasticityPanel');
+      if (b.elasticity && b.elasticity.shocks) {
+        ep.style.display = 'block';
+        document.getElementById('elasticityMeta').textContent =
+          `Point Elasticity (Ed): ${fmtNum(b.elasticity.point_elasticity, 4)}   |   dQ/dP: ${fmtNum(b.elasticity.dq_dp, 2)}`;
+        document.getElementById('shockBody').innerHTML = b.elasticity.shocks.map(s => `
+          <tr>
+            <td>${s.shock_bps}</td>
+            <td>${fmtNum(s.implied_delta_price, 6)}</td>
+            <td>${fmtNum(s.expected_delta_q, 2)}</td>
+            <td>${fmtNum(s.proceeds_delta, 2)}</td>
+            <td>${s.extrapolated ? '<span class="badge badge-warn">YES</span>' : 'NO'}</td>
+          </tr>
+        `).join('');
+      } else {
+        ep.style.display = 'none';
+      }
+
+      document.getElementById('cfBody').innerHTML = (b.cash_flows || []).map(cf => `
+        <tr>
+          <td>${cf.accrual_start}</td>
+          <td>${cf.accrual_end}</td>
+          <td>${cf.payment_date}</td>
+          <td>${cf.coupon}</td>
+          <td>${cf.principal}</td>
+          <td>${cf.total}</td>
+          <td>${cf.remaining_notional}</td>
+        </tr>
+      `).join('');
+    }
+
+    function loadData(data, sourceLabel) {
+      if (!Array.isArray(data) || data.length === 0) {
+        statusEl.className = 'status error';
+        statusEl.textContent = 'Loaded JSON does not contain a non-empty bond array.';
+        return;
+      }
+      bonds = data;
+      selectEl.disabled = false;
+      selectEl.innerHTML = bonds.map((b, i) => `<option value="${i}">${b.bond_id}</option>`).join('');
+      statusEl.className = 'status';
+      statusEl.textContent = `Loaded ${bonds.length} bond(s) from ${sourceLabel}.`;
+      renderBond(0);
+    }
+
+    selectEl.addEventListener('change', (e) => renderBond(Number(e.target.value)));
+    document.getElementById('fileInput').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          loadData(JSON.parse(reader.result), file.name);
+        } catch (err) {
+          statusEl.className = 'status error';
+          statusEl.textContent = `Failed to parse ${file.name}: ${err.message}`;
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    fetch('../data/results.json')
+      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+      .then(data => loadData(data, '../data/results.json'))
+      .catch(() => {
+        statusEl.className = 'status';
+        statusEl.textContent = 'Serve from repo root (e.g. python3 -m http.server 8000) or click "Load results.json" to open a report file.';
+      });
+  </script>
+</body>
+</html>

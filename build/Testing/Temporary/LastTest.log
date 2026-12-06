@@ -1,0 +1,19 @@
+Start testing: Dec 05 14:56 UTC
+----------------------------------------------------------
+1/1 Testing: bond_engine_tests
+1/1 Test: bond_engine_tests
+Command: "/mnt/c/Users/DELL/OneDrive/Desktop/yubi/build/bond_tests"
+Directory: /mnt/c/Users/DELL/OneDrive/Desktop/yubi/build
+"bond_engine_tests" start time: Dec 05 14:56 UTC
+Output:
+----------------------------------------------------------
+ALL TESTS PASSED
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"bond_engine_tests" end time: Dec 05 14:56 UTC
+"bond_engine_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 05 14:56 UTC
